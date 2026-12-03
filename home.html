@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexCode | Home</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Fireflies -->
+    <canvas id="fireflyCanvas"></canvas>
+
+    <div class="scene">
+
+        <!-- LEFT: BLUE LAMP -->
+        <div class="lamp-area">
+            <div class="lamp-structure">
+
+                <div class="lamp-neck"></div>
+
+                <div class="lamp-head">
+                    <div class="lamp-cap"></div>
+                    <div class="lamp-shade"></div>
+                    <div class="lamp-bulb"></div>
+                    <div class="light-cone"></div>
+                </div>
+
+                <div class="lamp-pole"></div>
+                <div class="lamp-base"></div>
+
+                <!-- Interactive Rope -->
+                <canvas id="ropeCanvas" width="220" height="240"></canvas>
+
+                <div class="pull-hint" id="pullHint">
+                    Pull & release cord ↓
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RIGHT: HOME PAGE -->
+        <div class="home-area">
+
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fa-solid fa-bolt"></i>
+                    ApexCode
+                </div>
+
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+
+            <main class="home-content" id="home">
+
+                <div class="welcome-badge">
+                    <i class="fa-solid fa-star"></i>
+                    Welcome to ApexCode
+                </div>
+
+                <h1>
+                    Illuminate Your
+                    <span>Digital World.</span>
+                </h1>
+
+                <p class="description">
+                    Discover a world of creativity, innovation and technology.
+                    We build modern digital experiences that turn your ideas
+                    into reality.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="primary-btn">
+                        Explore More
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        <i class="fa-regular fa-circle-play"></i>
+                        Learn More
+                    </a>
+                </div>
+
+                <div class="features" id="services">
+
+                    <div class="feature">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Development</h3>
+                        <p>Modern web solutions</p>
+                    </div>
+
+                    <div class="feature">
+                        <i class="fa-solid fa-palette"></i>
+                        <h3>Creative Design</h3>
+                        <p>Beautiful experiences</p>
+                    </div>
+
+                    <div class="feature">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h3>Innovation</h3>
+                        <p>Ideas into reality</p>
+                    </div>
+
+                </div>
+
+                <div class="home-footer" id="contact">
+                    <span>
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Pull the lamp cord to illuminate your journey.
+                    </span>
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="script1.js"></script>
+
+</body>
+
+</html>
